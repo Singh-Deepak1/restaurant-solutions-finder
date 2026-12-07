@@ -13,4 +13,10 @@ class Problem extends Model
         'title',
         'description',
     ];
+
+    // Add this relationship
+    public function solutions()
+    {
+        return $this->hasMany(Solution::class);
+    }
 }

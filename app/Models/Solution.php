@@ -14,4 +14,10 @@ class Solution extends Model
         'title',
         'description',
     ];
+
+    // Add this relationship
+    public function problem()
+    {
+        return $this->belongsTo(Problem::class);
+    }
 }
